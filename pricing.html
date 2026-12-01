@@ -305,6 +305,9 @@
   .prose p strong{color:var(--ink)}
   .promise{background:var(--tint);border-radius:var(--radius);padding:32px 34px;margin:28px 0;border-left:4px solid var(--purple)}
   .promise p{font-size:1.08rem;font-weight:600;color:var(--ink);margin:0}
+  .promise.fallback ul{margin:0;padding-left:1.2em}
+  .promise.fallback li{font-size:1rem;font-weight:500;color:var(--ink);margin:0 0 12px}
+  .promise.fallback li:last-child{margin:0}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
   .contact-card{background:var(--tint);border-radius:var(--radius);padding:40px 36px}
   .contact-card h3{font-size:1.1rem;font-weight:800;margin-bottom:16px}
@@ -1226,6 +1229,25 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
   <div class="wrap">
     <div class="promise reveal">
       <p><strong>How it works, so there are no surprises:</strong> 50% to start, 50% at launch. You see the design before anything is built, and two rounds of revisions are included after the first draft. The price we agree on the call does not go up afterwards. Premium projects can be paid by milestone.</p>
+    </div>
+  </div>
+</section>
+
+<!-- If it goes wrong: restates the written agreement only (CLIENT-CONTRACT-TEMPLATE sections 3, 4, 6, 11) -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>If it goes wrong.</h2>
+      <p>This is what the written agreement says, in plain words, before you sign anything.</p>
+    </div>
+    <div class="promise reveal fallback">
+      <ul>
+        <li><strong>Revisions:</strong> two rounds are included after the first draft. More rounds are quoted at $125/hour before any work starts.</li>
+        <li><strong>Payment:</strong> half at signing, half on launch day before the site goes live. Work begins once the deposit clears. The deposit is non-refundable.</li>
+        <li><strong>If you end the project:</strong> email is enough. If it is after the first draft, you pay for the work done up to that point, up to the full fee, and you receive everything completed and paid for.</li>
+        <li><strong>If I end it:</strong> only if you are unresponsive for more than 30 days or a payment is more than 30 days overdue. I hand over all the work completed to date.</li>
+        <li><strong>Ownership:</strong> once the final payment is made, the website, its code, design and content created for your project become yours. A care plan is optional and is not a condition of that transfer.</li>
+      </ul>
     </div>
   </div>
 </section>

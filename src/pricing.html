@@ -306,6 +306,9 @@
   .prose p strong{color:var(--ink)}
   .promise{background:var(--tint);border-radius:var(--radius);padding:32px 34px;margin:28px 0;border-left:4px solid var(--purple)}
   .promise p{font-size:1.08rem;font-weight:600;color:var(--ink);margin:0}
+  .promise.fallback ul{margin:0;padding-left:1.2em}
+  .promise.fallback li{font-size:1rem;font-weight:500;color:var(--ink);margin:0 0 12px}
+  .promise.fallback li:last-child{margin:0}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
   .contact-card{background:var(--tint);border-radius:var(--radius);padding:40px 36px}
   .contact-card h3{font-size:1.1rem;font-weight:800;margin-bottom:16px}
@@ -1055,6 +1058,25 @@
   <div class="wrap">
     <div class="promise reveal">
       <p><span lang="en"><strong>How it works, so there are no surprises:</strong> 50% to start, 50% at launch. You see the design before anything is built, and two rounds of revisions are included after the first draft. The price we agree on the call does not go up afterwards. Premium projects can be paid by milestone.</span><span lang="es"><strong>Cómo funciona, para que no haya sorpresas:</strong> 50% para comenzar, 50% al lanzamiento. Ves el diseño antes de que se construya nada, y se incluyen dos rondas de revisiones después del primer borrador. El precio que acordamos en la llamada no sube después. Los proyectos Premium se pueden pagar por hitos.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- If it goes wrong: restates the written agreement only (CLIENT-CONTRACT-TEMPLATE sections 3, 4, 6, 11) -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2><span lang="en">If it goes wrong.</span><span lang="es">Si algo sale mal.</span></h2>
+      <p><span lang="en">This is what the written agreement says, in plain words, before you sign anything.</span><span lang="es">Esto es lo que dice el acuerdo escrito, en palabras claras, antes de que firmes nada.</span></p>
+    </div>
+    <div class="promise reveal fallback">
+      <ul>
+        <li><span lang="en"><strong>Revisions:</strong> two rounds are included after the first draft. More rounds are quoted at {{CARE_OVERAGE}}/hour before any work starts.</span><span lang="es"><strong>Revisiones:</strong> se incluyen dos rondas después del primer borrador. Las rondas adicionales se cotizan a {{CARE_OVERAGE}}/hora antes de empezar cualquier trabajo.</span></li>
+        <li><span lang="en"><strong>Payment:</strong> half at signing, half on launch day before the site goes live. Work begins once the deposit clears. The deposit is non-refundable.</span><span lang="es"><strong>Pago:</strong> la mitad al firmar y la otra mitad el día del lanzamiento, antes de que el sitio salga en vivo. El trabajo empieza cuando se acredita el depósito. El depósito no es reembolsable.</span></li>
+        <li><span lang="en"><strong>If you end the project:</strong> email is enough. If it is after the first draft, you pay for the work done up to that point, up to the full fee, and you receive everything completed and paid for.</span><span lang="es"><strong>Si tú terminas el proyecto:</strong> basta un correo. Si ya se entregó el primer borrador, pagas el trabajo realizado hasta ese momento, hasta el total del proyecto, y recibes todo lo completado y pagado.</span></li>
+        <li><span lang="en"><strong>If I end it:</strong> only if you are unresponsive for more than 30 days or a payment is more than 30 days overdue. I hand over all the work completed to date.</span><span lang="es"><strong>Si yo termino el proyecto:</strong> solo si no respondes durante más de 30 días o un pago lleva más de 30 días vencido. Te entrego todo el trabajo completado hasta la fecha.</span></li>
+        <li><span lang="en"><strong>Ownership:</strong> once the final payment is made, the website, its code, design and content created for your project become yours. A care plan is optional and is not a condition of that transfer.</span><span lang="es"><strong>Propiedad:</strong> una vez hecho el pago final, el sitio web, su código, diseño y contenido creados para tu proyecto pasan a ser tuyos. Un plan de cuidado es opcional y no es condición de esa transferencia.</span></li>
+      </ul>
     </div>
   </div>
 </section>

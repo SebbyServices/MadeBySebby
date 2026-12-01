@@ -305,6 +305,9 @@
   .prose p strong{color:var(--ink)}
   .promise{background:var(--tint);border-radius:var(--radius);padding:32px 34px;margin:28px 0;border-left:4px solid var(--purple)}
   .promise p{font-size:1.08rem;font-weight:600;color:var(--ink);margin:0}
+  .promise.fallback ul{margin:0;padding-left:1.2em}
+  .promise.fallback li{font-size:1rem;font-weight:500;color:var(--ink);margin:0 0 12px}
+  .promise.fallback li:last-child{margin:0}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
   .contact-card{background:var(--tint);border-radius:var(--radius);padding:40px 36px}
   .contact-card h3{font-size:1.1rem;font-weight:800;margin-bottom:16px}
@@ -1226,6 +1229,25 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
   <div class="wrap">
     <div class="promise reveal">
       <p><strong>Cómo funciona, para que no haya sorpresas:</strong> 50% para comenzar, 50% al lanzamiento. Ves el diseño antes de que se construya nada, y se incluyen dos rondas de revisiones después del primer borrador. El precio que acordamos en la llamada no sube después. Los proyectos Premium se pueden pagar por hitos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- If it goes wrong: restates the written agreement only (CLIENT-CONTRACT-TEMPLATE sections 3, 4, 6, 11) -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Si algo sale mal.</h2>
+      <p>Esto es lo que dice el acuerdo escrito, en palabras claras, antes de que firmes nada.</p>
+    </div>
+    <div class="promise reveal fallback">
+      <ul>
+        <li><strong>Revisiones:</strong> se incluyen dos rondas después del primer borrador. Las rondas adicionales se cotizan a $125/hora antes de empezar cualquier trabajo.</li>
+        <li><strong>Pago:</strong> la mitad al firmar y la otra mitad el día del lanzamiento, antes de que el sitio salga en vivo. El trabajo empieza cuando se acredita el depósito. El depósito no es reembolsable.</li>
+        <li><strong>Si tú terminas el proyecto:</strong> basta un correo. Si ya se entregó el primer borrador, pagas el trabajo realizado hasta ese momento, hasta el total del proyecto, y recibes todo lo completado y pagado.</li>
+        <li><strong>Si yo termino el proyecto:</strong> solo si no respondes durante más de 30 días o un pago lleva más de 30 días vencido. Te entrego todo el trabajo completado hasta la fecha.</li>
+        <li><strong>Propiedad:</strong> una vez hecho el pago final, el sitio web, su código, diseño y contenido creados para tu proyecto pasan a ser tuyos. Un plan de cuidado es opcional y no es condición de esa transferencia.</li>
+      </ul>
     </div>
   </div>
 </section>
