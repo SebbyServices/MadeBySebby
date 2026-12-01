@@ -117,10 +117,11 @@
   .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:56px}
   .metric{
     background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
-    padding:32px 24px;text-align:center;
+    padding:32px 24px;text-align:center;min-width:0;overflow-wrap:break-word;
   }
   .metric .number{font-size:2.4rem;font-weight:800;color:var(--purple);letter-spacing:-.02em;line-height:1.1;margin-bottom:6px}
   .metric .label{font-size:.88rem;font-weight:600;color:var(--ink-soft)}
+  @media(max-width:340px){.metric{padding:28px 12px}.metric .number{font-size:2rem}}
 
   /* ---------- Sitecard ---------- */
   .sitecard{display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px rgba(26,29,41,.10);transition:transform .18s, box-shadow .18s;background:#fff;max-width:560px}
