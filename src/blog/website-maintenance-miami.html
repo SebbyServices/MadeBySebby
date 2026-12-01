@@ -163,6 +163,10 @@
     img{max-width:100%!important;filter:none!important}
     .reveal{opacity:1!important;transform:none!important}
   }
+  .scan-chart .sc-row{margin-bottom:16px}
+  .scan-chart .sc-lab{font-size:.95rem;color:var(--ink);margin-bottom:6px}
+  .scan-chart svg{display:block}
+  .scan-chart figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
 </style>
 
 <!-- seo:start -->
@@ -266,6 +270,13 @@
         <li><span lang="en"><strong>19 of the 101 sites that show a copyright year show one before 2026.</strong> Fifteen still say 2024 or earlier.</span><span lang="es"><strong>19 de los 101 sitios que muestran un año de copyright muestran uno anterior a 2026.</strong> Quince todavía dicen 2024 o antes.</span></li>
         <li><span lang="en"><strong>7 of 138 don't send a plain http:// visitor to the secure https:// version</strong>, so anyone who types the address by hand can land on the unsecured page.</span><span lang="es"><strong>7 de 138 no mandan al visitante que entra por http:// a la versión segura https://</strong>, así que quien escribe la dirección a mano puede caer en la página sin seguridad.</span></li>
       </ul>
+      <figure class="reveal scan-chart" style="margin:0 0 28px;max-width:38em">
+        <figcaption style="margin:0 0 14px"><span lang="en">Source: my own check of 149 Miami-Dade and Broward homepages, loaded on November 7, 2026 (method at the end). Share of the sites that answered each check.</span><span lang="es">Fuente: mi propia revisión de 149 páginas principales de Miami-Dade y Broward, cargadas el 7 de noviembre de 2026 (método al final). Porcentaje de los sitios que respondieron a cada revisión.</span></figcaption>
+        <div class="sc-row"><div class="sc-lab"><span lang="en">95 of 149 run on WordPress</span><span lang="es">95 de 149 funcionan con WordPress</span> <strong>64%</strong></div><svg viewBox="0 0 400 14" width="100%" height="14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="400" height="14" rx="7" fill="var(--line)"/><rect width="255.0" height="14" rx="7" fill="var(--purple)"/></svg></div>
+        <div class="sc-row"><div class="sc-lab"><span lang="en">10 of 43 show a WordPress version that is not current</span><span lang="es">10 de 43 muestran una versión de WordPress que no es la actual</span> <strong>23%</strong></div><svg viewBox="0 0 400 14" width="100%" height="14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="400" height="14" rx="7" fill="var(--line)"/><rect width="93.0" height="14" rx="7" fill="var(--purple)"/></svg></div>
+        <div class="sc-row"><div class="sc-lab"><span lang="en">19 of 101 show a copyright year before 2026</span><span lang="es">19 de 101 muestran un año de copyright anterior a 2026</span> <strong>19%</strong></div><svg viewBox="0 0 400 14" width="100%" height="14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="400" height="14" rx="7" fill="var(--line)"/><rect width="75.2" height="14" rx="7" fill="var(--purple)"/></svg></div>
+        <div class="sc-row"><div class="sc-lab"><span lang="en">7 of 138 do not forward http:// to https://</span><span lang="es">7 de 138 no redirigen http:// a https://</span> <strong>5%</strong></div><svg viewBox="0 0 400 14" width="100%" height="14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="400" height="14" rx="7" fill="var(--line)"/><rect width="20.3" height="14" rx="7" fill="var(--purple)"/></svg></div>
+      </figure>
       <p class="reveal"><span lang="en">None of those is a disaster on its own. Together they are a reliable sign of the same thing: nobody is looking after the site.</span><span lang="es">Ninguno de esos es un desastre por sí solo. Juntos son una señal confiable de lo mismo: nadie está cuidando el sitio.</span></p>
       <h2 class="reveal"><span lang="en">Why an old version matters more than an old footer</span><span lang="es">Por qué una versión vieja importa más que un pie de página viejo</span></h2>
       <p class="reveal"><span lang="en">A stale copyright year is cosmetic. A visitor who notices it just wonders whether you are still open. An old WordPress version is different: WordPress publishes its security fixes in the open, which means the weaknesses of old versions are public too. Plugins are the same, and a typical small site has a dozen or more of them, each updated on its own schedule.</span><span lang="es">Un año de copyright viejo es algo cosmético. El visitante que lo nota solo se pregunta si todavía estás abierto. Una versión vieja de WordPress es otra cosa: WordPress publica sus arreglos de seguridad abiertamente, lo que significa que las debilidades de las versiones viejas también son públicas. Con los plugins pasa lo mismo, y un sitio pequeño típico tiene una docena o más, cada uno actualizado a su ritmo.</span></p>

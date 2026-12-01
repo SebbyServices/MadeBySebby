@@ -123,6 +123,11 @@
   .metric .label{font-size:.88rem;font-weight:600;color:var(--ink-soft)}
 
   /* ---------- Sitecard ---------- */
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+  .ba figure{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+  .ba img{display:block;width:100%;height:auto}
+  .ba figcaption{padding:14px 18px;font-size:.95rem;color:var(--ink-soft)}
+  @media (max-width:760px){.ba{grid-template-columns:1fr}}
   .sitecard{display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px rgba(26,29,41,.10);transition:transform .18s, box-shadow .18s;background:#fff;max-width:560px}
   a.sitecard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,29,41,.16)}
   .sitecard .bar{background:#EDEDF2;padding:9px 14px;display:flex;align-items:center;gap:8px}
@@ -511,6 +516,22 @@
 </section>
 
 <!-- ============ RESULTS ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="reveal"><span lang="en">Then and now.</span><span lang="es">Antes y ahora.</span></h2>
+    <div class="ba reveal">
+      <figure>
+        <img src="assets/rieralaw-before.webp" width="900" height="563" loading="lazy" alt="Riera Law website homepage as archived in April 2022">
+        <figcaption><strong><span lang="en">Then: April 2022</span><span lang="es">Antes: abril de 2022</span></strong> <span lang="en">The firm's earlier homepage, as saved by the <a href="https://web.archive.org/web/20220404183433/https://www.rieralaw.com/" rel="noopener" target="_blank" style="color:var(--purple);text-decoration:underline">Internet Archive</a>.</span><span lang="es">La página principal anterior del bufete, tal como la guardó el <a href="https://web.archive.org/web/20220404183433/https://www.rieralaw.com/" rel="noopener" target="_blank" style="color:var(--purple);text-decoration:underline">Internet Archive</a>.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/rieralaw-after.webp" width="900" height="563" loading="lazy" alt="Riera Law website homepage today">
+        <figcaption><strong><span lang="en">Now: November 2026</span><span lang="es">Ahora: noviembre de 2026</span></strong> <span lang="en">The live homepage at rieralaw.com.</span><span lang="es">La página principal actual en rieralaw.com.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section style="padding-top:0">
   <div class="wrap">
     <h2 class="reveal"><span lang="en">The results.</span><span lang="es">Los resultados.</span></h2>
