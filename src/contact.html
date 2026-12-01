@@ -510,6 +510,20 @@
     img{max-width:100%!important;filter:none!important}
     .reveal{opacity:1!important;transform:none!important}
   }
+  /* ---------- Sticky CTA ---------- */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:40;
+    background:var(--purple-cta);color:#fff;
+    padding:14px 28px;text-align:center;
+    transform:translateY(100%);transition:transform .35s ease;
+    font-weight:600;font-size:.95rem;
+  }
+  .sticky-cta.show{transform:translateY(0)}
+  .sticky-cta a{color:#fff;text-decoration:none}
+  .sticky-cta a:hover{text-decoration:underline}
+  @media (max-width:640px){
+    .sticky-cta{font-size:.88rem;padding:12px 20px}
+  }
 </style>
 
 <!-- seo:start -->
@@ -671,6 +685,10 @@
           <input type="email" id="email" name="email" autocomplete="email" required>
         </div>
         <div>
+          <label for="phone"><span lang="en">Phone or WhatsApp (optional)</span><span lang="es">Teléfono o WhatsApp (opcional)</span></label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+        </div>
+        <div>
           <label for="business"><span lang="en">Business name</span><span lang="es">Nombre del negocio</span></label>
           <input type="text" id="business" name="business" autocomplete="organization">
         </div>
@@ -706,7 +724,7 @@
         access_key:'{{FORM_ACCESS_KEY}}',
         subject:s+(f.business.value?', '+f.business.value:''),
         from_name:f.name.value,
-        name:f.name.value,email:f.email.value,
+        name:f.name.value,email:f.email.value,phone:f.phone.value,
         business:f.business.value,website:f.website.value,message:f.message.value,
         botcheck:f.botcheck.checked,source:ref||'direct',page_lang:document.documentElement.lang,referrer:document.referrer.slice(0,200)
       })
@@ -724,9 +742,14 @@
   </div>
 </section>
 
+<div class="sticky-cta" id="stickyCta">
+  <a href="book.html"><span lang="en">Ready to talk? Book a free call</span><span lang="es">¿Listo para hablar? Agenda una llamada gratis</span>&nbsp;→</a>
+</div>
+
 </main>
 
 {{FOOTER}}
+<script>!function(){var cta=document.getElementById('stickyCta');if(!cta)return;var footer=document.querySelector('footer');var shown=false;window.addEventListener('scroll',function(){var y=window.scrollY;var fTop=footer?footer.getBoundingClientRect().top+y-window.innerHeight:Infinity;if(y>400&&y<fTop){if(!shown){cta.classList.add('show');shown=true}}else{if(shown){cta.classList.remove('show');shown=false}}},{passive:true})}()</script>
 <script>!function(){var l=document.documentElement.getAttribute('data-lang');if(l==='es'){var b=document.querySelectorAll('.lang-toggle button');if(b.length===2){b[0].classList.remove('active');b[1].classList.add('active')}}}()</script>
 <script>!function(){var els=document.querySelectorAll('.reveal');if(!els.length)return;var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){io.observe(el)})}()</script>
 
