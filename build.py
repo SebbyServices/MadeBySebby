@@ -84,11 +84,11 @@ PAGES = {
     "services.html": dict(
         es="servicios.html",
         meta=dict(
-            title="Diseño Web, Cuidado Web y SEO Local | Made by Sebby",
+            title="Diseño Web, Mantenimiento Web y SEO Local | Made by Sebby",
             desc="Diseño web personalizado, mantenimiento mensual y SEO local para pequeños negocios en Miami y el sur de Florida. Sitios bilingües, pensados para el celular.",
-            og_title="Diseño Web, Cuidado Web y SEO Local | Made by Sebby",
+            og_title="Diseño Web, Mantenimiento Web y SEO Local | Made by Sebby",
             og_desc="Diseño web personalizado, mantenimiento mensual y SEO local para pequeños negocios en Miami y el sur de Florida. Sitios bilingües hechos para convertir.",
-            tw_title="Diseño Web, Cuidado Web y SEO Local | Made by Sebby",
+            tw_title="Diseño Web, Mantenimiento Web y SEO Local | Made by Sebby",
             tw_desc="Diseño web personalizado, mantenimiento mensual y SEO local para pequeños negocios. Sitios bilingües, pensados para el celular, hechos para conseguir clientes.",
         ),
     ),
@@ -560,9 +560,9 @@ ALT_ES = {
     "Ortho Flow Recovery website in English on a phone": "Sitio web de Ortho Flow Recovery en inglés en un teléfono",
     "Ortho Flow Recovery website in Spanish on a phone": "Sitio web de Ortho Flow Recovery en español en un teléfono",
     "Made by Sebby: Web Design, Development, Website Care":
-        "Made by Sebby: Diseño Web, Desarrollo, Cuidado Web",
+        "Made by Sebby: Diseño Web, Desarrollo, Mantenimiento Web",
     "Made by Sebby | Web Design, Development, Website Care":
-        "Made by Sebby | Diseño Web, Desarrollo, Cuidado Web",
+        "Made by Sebby | Diseño Web, Desarrollo, Mantenimiento Web",
     "Sebby, web designer and developer, smiling at his workstation":
         "Sebby, diseñador y desarrollador web, sonriendo frente a su computadora",
     "Sebby, web designer and developer":
@@ -1003,7 +1003,7 @@ FOOTER_LINKS = {
     "services": (
         ("/services.html", "What I do", "Qué hago"),
         ("/pricing.html", "Pricing", "Precios"),
-        ("/website-care.html", "Website Care", "Cuidado Web"),
+        ("/website-care.html", "Website Care", "Mantenimiento web"),
         ("/website-audit.html", "Website Audit", "Auditoría Web"),
         ("/quick-fixes.html", "Quick Fixes", "Arreglos rápidos"),
         # Deliberately NOT a vertical link. The footer appears on all 52 pages,
@@ -1414,7 +1414,7 @@ CRUMBS = {
     "contact.html": {"en": "Contact", "es": "Contacto"},
     "book.html": {"en": "Book a Call", "es": "Agendar Llamada"},
     "pricing.html": {"en": "Pricing", "es": "Precios"},
-    "website-care.html": {"en": "Website Care", "es": "Cuidado Web"},
+    "website-care.html": {"en": "Website Care", "es": "Mantenimiento web"},
     "website-audit.html": {"en": "Website Audit", "es": "Auditoría Web"},
     "quick-fixes.html": {"en": "Quick Fixes", "es": "Arreglos Rápidos"},
     "content-production.html": {"en": "Content Production",
