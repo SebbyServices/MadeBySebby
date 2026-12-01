@@ -416,6 +416,17 @@ PAGES = {
             tw_desc="Precios reales de páginas web para pequeños negocios en 2026. Constructores hazlo tú mismo, freelancers y agencias comparados.",
         ),
     ),
+    "blog/law-firm-website-cost-miami.html": dict(
+        es="blog/costo-pagina-web-bufete-miami.html",
+        meta=dict(
+            title="Costo de una Página Web para Bufetes en Miami",
+            desc="Cuánto cuesta el sitio web de un bufete en Miami: precios Starter, Custom y Premium, qué incluye cada uno y Riera Law como ejemplo real.",
+            og_title="Costo de una Página Web para Bufetes en Miami",
+            og_desc="Cuánto cuesta el sitio web de un bufete en Miami, por nivel, con lo que incluye cada precio y un ejemplo real de más de 70 páginas de Riera Law Firm.",
+            tw_title="Costo de una Página Web para Bufetes en Miami",
+            tw_desc="Cuánto cuesta el sitio web de un bufete en Miami, por nivel, y un ejemplo real de Riera Law Firm.",
+        ),
+    ),
     "blog/why-your-competitor-gets-calls-from-google.html": dict(
         es="blog/por-que-tu-competencia-recibe-llamadas-de-google.html",
         meta=dict(
@@ -1447,6 +1458,7 @@ CRUMBS = {
     "blog/what-is-website-care.html": {
         "en": "What Website Care Actually Means",
         "es": "Qué Significa Realmente el Cuidado Web"},
+    "blog/law-firm-website-cost-miami.html": {"en": "Law Firm Website Cost in Miami", "es": "Costo de una Página Web para Bufetes en Miami"},
     "blog/how-much-does-a-website-cost.html": {
         "en": "How Much Does a Website Cost in 2026?",
         "es": "¿Cuánto Cuesta una Página Web en 2026?"},
