@@ -511,9 +511,7 @@ SHORTLINKS = {
 # off-site to pages that sit behind his own login (the HQ dashboard is a private
 # claude.ai artifact), so the URL being readable in this public repo exposes
 # nothing. Kept apart from SHORTLINKS, which point at the site and carry UTM tags.
-PRIVATE_LINKS = {
-    "hq/index.html": "https://claude.ai/artifact/9kKpfvMpR6JDQfBD6cAVip",
-}
+PRIVATE_LINKS = {}
 
 # One-off event screens: a single looping video (poster image first) filling a TV, opened by Sebby from a typed URL.
 # noindex and never linked, so they stay out of search and the sitemap.
@@ -813,7 +811,7 @@ def rewrite_head(html, source, lang):
         html = html.replace(
             '<meta property="og:url"',
             '<meta property="og:locale" content="%s">\n<meta property="og:url"'
-            % ("es_ES" if lang == "es" else "en_US"), 1)
+            % ("es_US" if lang == "es" else "en_US"), 1)
 
     if not noindex:
         alternates = ['<link rel="canonical" href="%s">' % self_url]
@@ -1132,9 +1130,10 @@ FOOTER_CSS = '''
 .sticky-cta .qc{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .sticky-cta .qc a{background:rgba(255,255,255,.16);border-radius:99px;padding:5px 14px;font-weight:700}
 .sticky-cta .qc-wa{background:#1FA855!important}
-.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.78rem}
+.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.875rem}
 footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
 .foot-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:40px;align-items:start;justify-content:normal}
+footer{overflow-wrap:anywhere}
 .ft-brand{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .ft-brand img{height:42px;width:auto;display:block}
 /* .ft-brand img{display:block} above outranks a bare .foot-logo-dark, which is why the white
@@ -1149,7 +1148,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    to 85% blended it to roughly 3.9:1 and was the ONLY accessibility failure
    Lighthouse reported, on all 52 pages. The smaller font already carries the
    visual hierarchy this was reaching for. */
-.ft-hours{font-size:.82rem}
+.ft-hours{font-size:.875rem}
 .ft-head{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
 .ft-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
 .ft-col a{font-size:.9rem;color:var(--muted)}
@@ -1162,10 +1161,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    wrap's side padding (it ran 28px past them on desktop, edge to edge on phones). */
 .ft-bottom{margin-top:44px;padding-bottom:26px}
 .ft-bottom-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding-top:22px;border-top:1px solid var(--line)}
-.ft-copy{font-size:.82rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
+.ft-copy{font-size:.875rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
 .ft-copy a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--purple) 55%,transparent);text-underline-offset:3px}
 .ft-copy a:hover{color:var(--purple)}
-.ft-legal{display:flex;gap:20px;font-size:.82rem}
+.ft-legal{display:flex;gap:20px;font-size:.875rem}
 .ft-legal a{color:var(--muted)}
 .ft-legal a:hover{color:var(--purple)}
 .ft-social{display:flex;gap:10px;margin-left:auto}

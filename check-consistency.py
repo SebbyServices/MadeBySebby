@@ -657,7 +657,13 @@ def check_contact_form():
             fail("contact form", page,
                  "redirects to the thank-you page on a timer rather than on a "
                  "successful response, so a failed send still says it worked")
-        if "generate_lead" not in html:
+        if "mbs_lead" not in html:
+            fail("contact form", page,
+                 "does not flag the submission for the thank-you page, so the GA4 "
+                 "generate_lead event never fires")
+    # The event itself lives on the thank-you page: fired just before a redirect, it is often cancelled.
+    for page in ("thank-you.html", "es/gracias.html"):
+        if os.path.isfile(page) and "generate_lead" not in read(page):
             fail("contact form", page,
                  "fires no GA4 conversion event, so submissions are invisible in analytics")
 

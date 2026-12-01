@@ -730,7 +730,8 @@
       })
     }).then(function(r){return r.json()}).then(function(d){
       if(!d.success)throw new Error(d.message||'send failed');
-      if(window.gtag)gtag('event','generate_lead',{event_category:'contact',event_label:'contact_form',lead_source:ref||'direct'});
+      // generate_lead fires on the thank-you page (thank-you.html), not here: an event sent just before a redirect is often cancelled.
+      try{sessionStorage.setItem('mbs_lead',ref||'direct')}catch(e){}
       window.location.href='/thank-you.html';
     })['catch'](function(){
       err.hidden=false;btn.disabled=false;btn.style.opacity='1';

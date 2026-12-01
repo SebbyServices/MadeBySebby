@@ -304,6 +304,9 @@
     .reveal{opacity:1;transform:none;transition:none}
   }
 
+  /* Large text: long Spanish words must wrap instead of widening the page */
+  h1,h2,h3,p,li,small{overflow-wrap:break-word}
+  .plan,.care>*,.hero-grid>*{min-width:0}
   /* ---------- Sticky CTA ---------- */
   .sticky-cta{
     position:fixed;bottom:0;left:0;right:0;z-index:40;
@@ -539,6 +542,7 @@
     border-bottom:1px solid var(--line);transition:color .15s}
   .svc-list strong{font-size:1.08rem;font-weight:700;letter-spacing:-.01em}
   .svc-list a>span{color:var(--ink-soft);font-size:.98rem}
+  .svc-list strong,.svc-list a>span{overflow-wrap:anywhere;min-width:0}
   .svc-list a:hover strong{color:var(--purple)}
   .svc-audit{margin-top:24px;font-size:.98rem;color:var(--ink-soft)}
   .svc-audit a{color:var(--purple);font-weight:600;text-decoration:underline}
@@ -552,16 +556,16 @@
   .r-head{text-align:center;padding-bottom:16px;margin-bottom:12px;border-bottom:1.5px dashed #CFCBD9}
   .r-head strong{display:block;font-size:.95rem;letter-spacing:.22em;text-transform:uppercase}
   .r-head span{font-size:.8rem;color:#6B7080}
-  .r-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0}
+  .r-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:10px 0}
   .r-row b{display:block;font-size:.98rem}
-  .r-row small{display:block;font-size:.78rem;color:#6B7080}
-  .r-amt{font-weight:800;font-size:1.02rem;white-space:nowrap}
-  .r-amt>span{font-weight:500;font-size:.75rem;color:#6B7080;margin-right:4px}
+  .r-row small{display:block;font-size:.875rem;color:#6B7080}
+  .r-amt{font-weight:800;font-size:1.02rem}
+  .r-amt>span{font-weight:500;font-size:.875rem;color:#6B7080;margin-right:4px}
   .r-rule{border-top:1.5px dashed #CFCBD9;margin:12px 0}
   .r-line{display:flex;justify-content:space-between;font-size:.9rem;padding:4px 6px;margin:0 -6px}
   .r-line>span:last-child{font-weight:700}
   .r-hl{background:linear-gradient(transparent 12%,var(--hl) 12%,var(--hl) 88%,transparent 88%)}
-  .r-foot{text-align:center;font-size:.8rem;color:#6B7080;margin-top:4px}
+  .r-foot{text-align:center;font-size:.875rem;color:#6B7080;margin-top:4px}
   .r-link{display:inline-block;margin-top:22px;font-weight:600;color:var(--purple)}
   .r-link:hover{text-decoration:underline}
 
@@ -603,11 +607,11 @@
   .mini .band-link{margin-top:12px;font-size:.92rem}
   .mini:hover .ph-mini{transform:rotate(0) translateY(-4px)}
   @media (max-width:760px){.minis{grid-template-columns:1fr;gap:44px}}
-  @media (max-width:480px){.mini{grid-template-columns:1fr;justify-items:start;gap:20px}.ph-mini{width:170px}}
+  @media (max-width:480px){.mini{grid-template-columns:minmax(0,1fr);justify-items:start;gap:20px}.ph-mini{width:170px}}
   .ph-mini{transition:transform .2s ease}
 
   @media (max-width:900px){
-    .svc-grid,.feat{grid-template-columns:1fr;gap:48px}
+    .svc-grid,.feat{grid-template-columns:minmax(0,1fr);gap:48px}
     .receipt-wrap{max-width:420px}
     .hero-visual{max-width:420px;margin:0 auto;padding-left:36px}
     .ph-hero{left:0}
@@ -617,7 +621,7 @@
     .hero-visual{padding-left:28px;padding-bottom:40px}
     .ph-hero{width:36%}
     .note-hero{left:30%;font-size:.82rem}
-    .svc-list a{grid-template-columns:1fr}
+    .svc-list a{grid-template-columns:minmax(0,1fr)}
     .receipt{transform:rotate(1deg);padding:24px 20px 22px}
     .band{padding:96px 0 80px}
     .stage{height:auto;aspect-ratio:1/1.12}
@@ -637,9 +641,10 @@
 .sticky-cta .qc{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .sticky-cta .qc a{background:rgba(255,255,255,.16);border-radius:99px;padding:5px 14px;font-weight:700}
 .sticky-cta .qc-wa{background:#1FA855!important}
-.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.78rem}
+.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.875rem}
 footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
 .foot-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:40px;align-items:start;justify-content:normal}
+footer{overflow-wrap:anywhere}
 .ft-brand{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .ft-brand img{height:42px;width:auto;display:block}
 /* .ft-brand img{display:block} above outranks a bare .foot-logo-dark, which is why the white
@@ -654,7 +659,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    to 85% blended it to roughly 3.9:1 and was the ONLY accessibility failure
    Lighthouse reported, on all 52 pages. The smaller font already carries the
    visual hierarchy this was reaching for. */
-.ft-hours{font-size:.82rem}
+.ft-hours{font-size:.875rem}
 .ft-head{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
 .ft-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
 .ft-col a{font-size:.9rem;color:var(--muted)}
@@ -667,10 +672,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    wrap's side padding (it ran 28px past them on desktop, edge to edge on phones). */
 .ft-bottom{margin-top:44px;padding-bottom:26px}
 .ft-bottom-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding-top:22px;border-top:1px solid var(--line)}
-.ft-copy{font-size:.82rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
+.ft-copy{font-size:.875rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
 .ft-copy a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--purple) 55%,transparent);text-underline-offset:3px}
 .ft-copy a:hover{color:var(--purple)}
-.ft-legal{display:flex;gap:20px;font-size:.82rem}
+.ft-legal{display:flex;gap:20px;font-size:.875rem}
 .ft-legal a{color:var(--muted)}
 .ft-legal a:hover{color:var(--purple)}
 .ft-social{display:flex;gap:10px;margin-left:auto}

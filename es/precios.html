@@ -218,8 +218,11 @@
   .care .btn:hover{background:var(--tint);transform:translateY(-1px)}
 
   /* Final CTA */
+  /* Large text: long Spanish words must wrap instead of widening the page */
+  h1,h2,h3,p,li,small{overflow-wrap:break-word}
+  .plan,.care>*,.hero-grid>*{min-width:0}
   .final{text-align:center;padding:110px 0}
-  .final h2{max-width:18em;margin:0 auto 18px}
+  .final h2{max-width:18em;margin:0 auto 18px;overflow-wrap:break-word}
   .final p{color:var(--ink-soft);font-size:1.1rem;margin-bottom:36px}
 
   /* Footer */
@@ -245,7 +248,7 @@
     .hero-grid{grid-template-columns:1fr;gap:44px}
     .portrait{max-width:420px;margin:0 auto}
     .cards,.steps,.work-grid{grid-template-columns:1fr 1fr}
-    .care{grid-template-columns:1fr;padding:52px 36px}
+    .care{grid-template-columns:minmax(0,1fr);padding:52px 36px}
   }
   @media (max-width:640px){
     .cards,.steps,.work-grid,.quotes{grid-template-columns:1fr}
@@ -500,15 +503,15 @@
   }
 
   /* ---------- Pricing Page Specifics ---------- */
-  .plan .price-label{font-size:.82rem;font-weight:600;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:.06em}
+  .plan .price-label{font-size:.875rem;font-weight:600;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:.06em}
   .plan .timeline{
     display:inline-flex;align-items:center;gap:6px;
-    font-size:.8rem;font-weight:600;color:var(--purple);
+    font-size:.875rem;font-weight:600;color:var(--purple);
     background:var(--tint);padding:6px 14px;border-radius:999px;
     margin-bottom:18px;
   }
   .plan .timeline svg{width:14px;height:14px;stroke:var(--purple);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-  .plan .best-for{font-size:.85rem;color:var(--muted);margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+  .plan .best-for{font-size:.875rem;color:var(--muted);margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
   .plan .best-for strong{color:var(--ink-soft);font-weight:700}
   .badge{
     position:absolute;top:-13px;left:50%;transform:translateX(-50%);
@@ -537,8 +540,8 @@
   .addons{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
   .addon{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;
     padding:26px 0;border-bottom:1px solid var(--line)}
-  .addon-name{font-weight:700;font-size:1.06rem;flex:1 1 260px}
-  .addon-price{font-weight:800;font-size:1.06rem;color:var(--purple);white-space:nowrap}
+  .addon-name{font-weight:700;font-size:1.06rem;flex:1 1 min(260px,100%);min-width:0;overflow-wrap:anywhere}
+  .addon-price{font-weight:800;font-size:1.06rem;color:var(--purple);overflow-wrap:anywhere;max-width:100%}
   .addon p{flex:1 1 100%;color:var(--ink-soft);font-size:.98rem;margin-top:2px}
   @media(max-width:900px){.included-grid{grid-template-columns:1fr 1fr}}
   @media(max-width:640px){.included-grid{grid-template-columns:1fr}}
@@ -558,13 +561,13 @@
   .calc-opts{display:flex;flex-wrap:wrap;gap:10px}
   .calc-opts label{cursor:pointer}
   .calc-opts input{position:absolute;opacity:0;width:0;height:0}
-  .calc-opts span.opt{display:inline-block;padding:10px 18px;border:1.5px solid var(--line);
-        border-radius:999px;font-size:.93rem;font-weight:600;color:var(--ink-soft);
+  .calc-opts span.opt{display:inline-block;padding:10px 18px;border:1.5px solid var(--muted);
+        border-radius:999px;font-size:.93rem;font-weight:600;color:var(--ink);
         transition:border-color .15s,background .15s,color .15s}
   .calc-opts input:checked + span.opt{border-color:var(--purple);background:var(--tint);color:var(--purple)}
   .calc-opts input:focus-visible + span.opt{outline:3px solid var(--blue);outline-offset:2px}
   .calc-out{border-top:1px solid var(--line);margin-top:30px;padding-top:26px}
-  .calc-tier{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  .calc-tier{font-size:.875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
         color:var(--purple);margin-bottom:8px}
   .calc-range{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;letter-spacing:-.03em;color:var(--ink)}
   .calc-typical{font-size:.95rem;color:var(--muted);margin-top:6px}
@@ -573,8 +576,8 @@
   .calc-care strong{color:var(--ink)}
   .calc-note{font-size:.88rem;color:var(--muted);margin-top:18px}
   .calc-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
-  .calc-email{display:flex;gap:8px;flex:1;min-width:260px}
-  .calc-email input{flex:1;padding:12px 15px;border:1.5px solid var(--line);border-radius:var(--radius-sm);
+  .calc-email{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:min(260px,100%)}
+  .calc-email input{flex:1 1 160px;min-width:0;padding:12px 15px;border:1.5px solid var(--line);border-radius:var(--radius-sm);
         font-family:inherit;font-size:.95rem;color:var(--ink);background:var(--white)}
   .calc-email button{padding:12px 18px;border:1.5px solid var(--line);border-radius:var(--radius-sm);
         background:none;font-family:inherit;font-size:.92rem;font-weight:600;color:var(--ink-soft);cursor:pointer}
@@ -595,9 +598,10 @@
 .sticky-cta .qc{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .sticky-cta .qc a{background:rgba(255,255,255,.16);border-radius:99px;padding:5px 14px;font-weight:700}
 .sticky-cta .qc-wa{background:#1FA855!important}
-.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.78rem}
+.sticky-cta .qc-hrs{width:100%;font-weight:500;opacity:.9;font-size:.875rem}
 footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
 .foot-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:40px;align-items:start;justify-content:normal}
+footer{overflow-wrap:anywhere}
 .ft-brand{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .ft-brand img{height:42px;width:auto;display:block}
 /* .ft-brand img{display:block} above outranks a bare .foot-logo-dark, which is why the white
@@ -612,7 +616,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    to 85% blended it to roughly 3.9:1 and was the ONLY accessibility failure
    Lighthouse reported, on all 52 pages. The smaller font already carries the
    visual hierarchy this was reaching for. */
-.ft-hours{font-size:.82rem}
+.ft-hours{font-size:.875rem}
 .ft-head{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
 .ft-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
 .ft-col a{font-size:.9rem;color:var(--muted)}
@@ -625,10 +629,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
    wrap's side padding (it ran 28px past them on desktop, edge to edge on phones). */
 .ft-bottom{margin-top:44px;padding-bottom:26px}
 .ft-bottom-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding-top:22px;border-top:1px solid var(--line)}
-.ft-copy{font-size:.82rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
+.ft-copy{font-size:.875rem;color:var(--muted);margin:0;flex:1 1 320px;line-height:1.6}
 .ft-copy a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--purple) 55%,transparent);text-underline-offset:3px}
 .ft-copy a:hover{color:var(--purple)}
-.ft-legal{display:flex;gap:20px;font-size:.82rem}
+.ft-legal{display:flex;gap:20px;font-size:.875rem}
 .ft-legal a{color:var(--muted)}
 .ft-legal a:hover{color:var(--purple)}
 .ft-social{display:flex;gap:10px;margin-left:auto}
@@ -665,7 +669,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 0;margin-top:0}
 <meta property="og:site_name" content="Made by Sebby">
 <meta property="og:title" content="Precios y Paquetes de Páginas Web | Made by Sebby">
 <meta property="og:description" content="Precios claros de páginas web para pequeños negocios. Básica desde $2,500, personalizada desde $5,000, premium desde $9,000. Sin costos ocultos.">
-<meta property="og:locale" content="es_ES">
+<meta property="og:locale" content="es_US">
 <meta property="og:url" content="https://madebysebby.com/es/precios.html">
 <meta property="og:image" content="https://madebysebby.com/assets/og/es/pricing.jpg">
 <meta property="og:image:width" content="1200">
